@@ -23,3 +23,5 @@ SIM_SALAS_CARRASCAL_1547/
 |---------|----------|
 | estilos.css| Es el archivo externo de CSS , sirve para guardar los estilos |
 |.gitignore| archivo secreto que impide que git tracque los archivos y carpetas ques e le indiquen |
+# Enlace al repoitorio
+- (https://salcarivan.github.io/simulacro-git-1547/.)
